@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Resume-Analyzer/static/css/main.e2618153.css",
+    "main.js": "/Resume-Analyzer/static/js/main.cab126e1.js",
+    "index.html": "/Resume-Analyzer/index.html",
+    "main.e2618153.css.map": "/Resume-Analyzer/static/css/main.e2618153.css.map",
+    "main.cab126e1.js.map": "/Resume-Analyzer/static/js/main.cab126e1.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e2618153.css",
+    "static/js/main.cab126e1.js"
+  ]
+}
